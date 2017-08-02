@@ -12,8 +12,24 @@ To stop _zipgateway_ you type:
 $ sudo /etc/init.d/zipgateway stop
 ```
 
+***
+
 The script starts and stops the ```zipgateway``` binary that is installed at ```/usr/local/sbin/zipgateway``` with the configuration options specified in ```/usr/local/etc/zipgateway.cfg```. The configuration options allowed in the file, as well as general documentation on _zipgateway_ is available in _zipgateway_'s ```man``` page:
 
 ``` bash
 $ man zipgateway
+```
+
+***
+
+The script also configures _zipgateway_ to output a log at ```/tmp/zipgateway.log```. You can examine the log file  with the ```less``` pager by typing:
+
+``` bash
+$ less -R /tmp/zipgateway.log
+```
+
+You can also follow the log while _zipgateway_ is running by typing:
+
+``` bash
+$ tail -f /tmp/zipgateway.log
 ```
