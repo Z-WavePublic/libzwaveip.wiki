@@ -142,6 +142,11 @@ _zipgateway_ announces the Z-Wave devices it manages as mDNS services. The SD Ca
 
 ```
 $ avahi-browse _z-wave._udp
+```
+
+which will show any discovered Z-Wave IP devices:
+
+```
 + br-lan IPv6 Static Controller [e3a6e2620100]              _z-wave._udp         local
 + br-lan IPv6 Switch Binary [e3a6e2620700]                  _z-wave._udp         local
 ```
