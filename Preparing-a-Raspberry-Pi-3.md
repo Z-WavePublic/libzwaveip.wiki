@@ -11,7 +11,7 @@ This guide uses "Etcher" from resin.io to prepare the SD Card. It can be downloa
 Select the image you downloaded from the Public Z-Wave site, insert the SD card you'd like to use to your computer, and click "Flash!"  
 
 <p align="center"> 
-  <img src="../images/sd_burn.gif" width="85%"/>
+  <img src="images/sd_burn.gif" width="85%"/>
 </p>
 
 ## Connecting to the Raspberry Pi
